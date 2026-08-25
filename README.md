@@ -1,4 +1,7 @@
-# :wave: The Basics of GitHub 
+# :wave: The Basics of GitHub
+# **Today's date is August 25th.**
+## 
+
 
 ## 🤓 Course overview and learning outcomes 
 
