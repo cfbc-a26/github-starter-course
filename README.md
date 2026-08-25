@@ -1,4 +1,7 @@
 # :wave: The Basics of GitHub 
+My name is Chongxiao Liu.
+
+🤓🤓🤓
 
 ## 🤓 Course overview and learning outcomes 
 
