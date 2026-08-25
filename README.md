@@ -1,4 +1,4 @@
-# :wave: The Basics of GitHub 
+# Python is WAY better than Java!
 
 ## 🤓 Course overview and learning outcomes 
 
