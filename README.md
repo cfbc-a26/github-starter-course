@@ -1,4 +1,4 @@
-# :wave: The Basics of GitHub 
+# :wave: The Basics of GitHub, Github is so cool man
 
 ## 🤓 Course overview and learning outcomes 
 
