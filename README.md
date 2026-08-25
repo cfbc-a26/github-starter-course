@@ -1,6 +1,8 @@
 # :wave: The Basics of GitHub 
 My name is Chongxiao Liu, and you can just call me Felix.
-![large_dog](large_dog.jpg)
+
+- ![large_dog](large_dog.jpg)
+
 ## 🤓 Course overview and learning outcomes 
 
 The goal of this course is to give you a brief introduction to GitHub. We’ll also provide you with materials for further learning and a few ideas to get you started on our platform. 🚀
