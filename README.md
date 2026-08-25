@@ -1,4 +1,11 @@
-# :wave: The Basics of GitHub 
+# Assignment 2
+Olie-Li
+
+- anything
+- *baby*
+- **conference**
+`echo "Hello, World"`
+ :wave: The Basics of GitHub 
 
 ## 🤓 Course overview and learning outcomes 
 
