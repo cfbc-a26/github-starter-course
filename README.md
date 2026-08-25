@@ -1,7 +1,7 @@
 # :wave: The Basics of GitHub 
-My name is Chongxiao Liu, and you can just call me Felix.
+My name is Chongxiao Liu.
 
-- ![large_dog](large_dog.jpg)
+🤓🤓🤓
 
 ## 🤓 Course overview and learning outcomes 
 
