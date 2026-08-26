@@ -1,6 +1,6 @@
 # :wave: The Basics of GitHub 
 
-## Types of Brassica
+## 🥦 Types of Brassica
 Brassica is a genus of plants which has been domesticated into varieties of foods commonly eaten around the world! Types of Brassica include:
 * Brussels Sprouts
 * Cabbage
