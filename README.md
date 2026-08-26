@@ -1,3 +1,5 @@
+It's so great to learn about git and github!!!
+
 # :wave: The Basics of GitHub 
 
 ## 🤓 Course overview and learning outcomes 
