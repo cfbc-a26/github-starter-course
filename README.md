@@ -1,3 +1,5 @@
+This was a good review of the concepts!
+
 # :wave: The Basics of GitHub 
 
 ## 🤓 Course overview and learning outcomes 
