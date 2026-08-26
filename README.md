@@ -1,5 +1,16 @@
 # :wave: The Basics of GitHub 
 
+## Types of Brassica
+Brassica is a genus of plants which has been domesticated into varieties of foods commonly eaten around the world! Types of Brassica include:
+* Brussels Sprouts
+* Cabbage
+* Kale
+* Broccoli
+* Kohlrabi
+* Cauliflower
+* Collards
+
+
 ## 🤓 Course overview and learning outcomes 
 
 The goal of this course is to give you a brief introduction to GitHub. We’ll also provide you with materials for further learning and a few ideas to get you started on our platform. 🚀
